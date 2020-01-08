@@ -3,7 +3,9 @@ Install Docker(on host or guest) : "Docker Installation Guide":https://docs.dock
 
 Steps:
 # Install git, python
-<pre><code>sudo apt install git python</code></pre>
+<pre><code>sudo apt install git python
+or
+yum install git python</code></pre>
 # Clone from repository
 <pre><code>git clone https://github.com/retspen/webvirtcloud.git</code></pre>
 # Move to the installation folder
