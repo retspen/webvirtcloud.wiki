@@ -15,8 +15,7 @@ yum install git python</code></pre>
 # Enter python command interpreter:
 <pre><code>python</code></pre>
 # Generate random number using Python:
-<pre><code>
-import random, string
+<pre><code>import random, string
 haystack = string.ascii_letters + string.digits + string.punctuation
 print(''.join([random.SystemRandom().choice(haystack) for _ in range(50)]))
 </code></pre>
