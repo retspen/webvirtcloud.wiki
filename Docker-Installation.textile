@@ -1,9 +1,9 @@
 Install Docker : "Docker Installation Guide":https://docs.docker.com/install/linux/docker-ce/centos/
 
 Steps:
-# git clone https://github.com/retspen/webvirtcloud.git
-# cd webvirtcloud/
-# cp webvirtcloud/settings.py.template webvirtcloud/settings.py
+# <pre><code>git clone https://github.com/retspen/webvirtcloud.git</code></pre>
+# <pre><code>cd webvirtcloud/</code></pre>
+# <pre><code>cp webvirtcloud/settings.py.template webvirtcloud/settings.py</code></pre>
 # Generate random number:
 <pre><code>
 python
@@ -17,8 +17,8 @@ print(''.join([random.SystemRandom().choice(haystack) for _ in range(50)]))
 exit()
 </code></pre>
 # copy 'generated code' and paste it to webvirtcloud/settings.py as SECRET_KEY = ''
-# docker build -t retspen/webvirtcloud:0.1 .
-# docker run -d -p 80:80 -p 6080:6080 retspen/webvirtcloud:0.1
+# <pre><code>docker build -t retspen/webvirtcloud:0.1 .</code></pre>
+# <pre><code>docker run -d -p 80:80 -p 6080:6080 retspen/webvirtcloud:0.1</code></pre>
 # Run browser enter host url with http.
 # Login with: Username admin, password admin
 # Change your admin password
@@ -29,4 +29,4 @@ First you need to get the id of the container.
 or
 <pre><code>docker container ls</code></pre>
 # Then to start the container use this command:
-<pre><code>docker start "docker container id"</code></pre>
+<pre><code>docker start <docker container id></code></pre>
