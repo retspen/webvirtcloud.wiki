@@ -31,7 +31,7 @@ print(''.join([random.SystemRandom().choice(haystack) for _ in range(50)]))
 
 ***
 
-Additional Information:
+*Additional Information:*
 # Docker run command creates new container from base image.
 # To stop docker container use:  
 <pre><code>docker stop <container id></code></pre>
@@ -43,7 +43,7 @@ docker container ls</code></pre>
 <pre><code>docker start <container id></code></pre>
 
 ***
-Update Webvirtcloud
+*Update Webvirtcloud:*
 # Enter running container
 <pre><code>docker exec -it <container id> /bin/bash</code></pre>
 # Run followed commands
