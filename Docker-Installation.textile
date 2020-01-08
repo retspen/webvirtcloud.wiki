@@ -12,6 +12,8 @@ yum install git python</code></pre>
 <pre><code>cd webvirtcloud/</code></pre>
 # Copy the setting.py file
 <pre><code>cp webvirtcloud/settings.py.template webvirtcloud/settings.py</code></pre>
+# Enter python command interpreter:
+<pre><code>python</code></pre>
 # Generate random number using Python:
 <pre><code>
 import random, string
