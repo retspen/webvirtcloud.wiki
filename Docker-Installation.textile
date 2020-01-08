@@ -45,7 +45,7 @@ Update Webvirtcloud
 <pre><code>docker exec -it <container id> /bin/bash</code></pre>
 # Run followed commands
 <pre><code>cd /srv/webvirtcloud
-sudo source venv/bin/activate
+source venv/bin/activate
 git pull
 pip install -U -r conf/requirements.txt 
 python manage.py migrate
