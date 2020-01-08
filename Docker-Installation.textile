@@ -23,3 +23,10 @@ exit()
 # Login with: Username admin, password admin
 # Change your admin password
 # Add new host
+# After the first start the container must be started with another command.
+First you need to get the id of the container.
+<pre><code>docker ps -a</code></pre>
+or
+<pre><code>docker container ls</code></pre>
+# Then to start the container use this command:
+<pre><code>docker start "docker container id"</code></pre>
