@@ -56,3 +56,4 @@ pip install -U -r conf/requirements.txt
 python manage.py makemigrations
 python manage.py migrate
 </code></pre>
+# Check webvirtcloud/settings.py.template to see if there is new configs... If it is, then copy them to webvirtcloud/settings.py file
