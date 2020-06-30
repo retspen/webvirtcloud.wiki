@@ -3,9 +3,7 @@
 
 ***Steps:***
 1. Install git, python
-<pre><code>sudo apt install git python
-or
-yum install git python</code></pre>
+<pre><code>yum install git python</code></pre>
 2. Clone from repository
 <pre><code>git clone https://github.com/retspen/webvirtcloud.git</code></pre>
 3 Move to the installation folder
