@@ -1,4 +1,4 @@
-## *First Install podman* (on host or guest): 
+*First Install podman* (on host or guest) then: 
 
 
 ***Steps:***
