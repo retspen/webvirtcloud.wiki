@@ -1,5 +1,6 @@
 1. Install dependencies:
    ```
+   sudo yum install -y epel-release
    sudo yum -y install python-virtualenv python-devel libvirt-devel glibc gcc nginx supervisor libxml2 libxml2-devel git
    ```
 
