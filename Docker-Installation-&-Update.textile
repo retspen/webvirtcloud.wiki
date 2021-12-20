@@ -3,7 +3,7 @@
 
 *Steps:*
 # Install git, python3
-<pre><code>sudo apt install git python
+<pre><code>sudo apt install git python3
 or
 yum install git python3</code></pre>
 # Clone from repository
