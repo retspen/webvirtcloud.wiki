@@ -30,10 +30,10 @@
    [program:webvirtcloud]
    command=/srv/webvirtcloud/venv/bin/gunicorn webvirtcloud.wsgi:application -c /srv/webvirtcloud/gunicorn.conf.py
    directory=/srv/webvirtcloud
-   user=nginx`<br />
-   autostart=true`<br />
-   autorestart=true`<br />
-   redirect_stderr=true`<br />
+   user=nginx
+   autostart=true
+   autorestart=true
+   redirect_stderr=true
 
    [program:novncd]
    command=/srv/webvirtcloud/venv/bin/python /srv/webvirtcloud/console/novncd
